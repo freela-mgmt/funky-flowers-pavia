@@ -1,0 +1,5 @@
+# Media review
+
+Reviewed all12 site sections at1440×1000 and390×844, initial captures in research/funky-flowers-pavia/review and final affected sections in review/final. All local images decoded; no horizontal overflow or browser page errors. Seven licensed Pexels images are different from every reference asset; provenance and licenses are in stock-licenses.json and public/media/LICENSES.md. Each photo has an illustrative label and disclosure; no stock subject is identified as Giorgia/Carolina, their shop, products or event. Exact original arrangements remain linked to official posts.
+
+Hero/craft/shop use distinct wide photographs and lower-left copy with local bottom gradient; occasion/catalog portrait boxes preserve3:4 crops. Wedding and ceramic splits preserve720×874 photo proportions desktop and473.4px photo at390mobile. Photography and real video frame sheets were visually inspected before curation. Twelve original business photographs and four full audiovisual videos remain research-only; original platform player provides the selected December1 video. No prices, inventory or third-party restaurant contact was imported.
