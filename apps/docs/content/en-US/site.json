@@ -1,0 +1,26 @@
+{
+  "title": "Funky Flowers — Project documentation",
+  "description": "T0 independent Italian florist preview, based on public business research and measured Flower Dose composition.",
+  "sections": [
+    {
+      "title": "Architecture",
+      "text": "Next static export, pnpm/Turbo, JSON CMS/config ports and ConfigManager factories. Slider SDK isolated behind a port, adapter and configured factory. No backend or stored submissions."
+    },
+    {
+      "title": "Visual system",
+      "text": "Actual UI/UX Pro Max query supplied Great Vibes/Cormorant Infant and monochrome palette. Flower Dose measured geometry, responsive behavior and motion own composition; exceptions documented in design-assets."
+    },
+    {
+      "title": "Verified content",
+      "text": "One Pavia shop, Giorgia Mannarino/Carolina Vaghi, confirmed professional WhatsApp/email. Four source-linked examples without invented pricing/availability. Restaurant collaborator menu/phone excluded."
+    },
+    {
+      "title": "Media",
+      "text": "Pexels photographs are illustrative; downloaded business media and all reference media stay local. Original native Instagram player provides actual business video. Public catalog item collection blocked at login."
+    },
+    {
+      "title": "Quality and preview",
+      "text": "Noindex freela-mgmt GitHub Pages preview. Build/export, direct visual/function/motion/media review and Lighthouse enabled; tests, lint, coverage and Storybook disabled."
+    }
+  ]
+}

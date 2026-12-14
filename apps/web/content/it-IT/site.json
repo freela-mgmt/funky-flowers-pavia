@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "title": "Funky Flowers | Fiori, allestimenti e cose belle a Pavia",
+    "description": "Bouquet, fiori freschi, secchi e stabilizzati, allestimenti e cose belle. Scopri Funky Flowers e contatta la bottega di Giorgia e Carolina a Pavia."
+  },
+  "brand": {
+    "name": "Funky Flowers",
+    "city": "Pavia",
+    "phone": "+393517138976",
+    "phoneLabel": "+39 351 713 8976",
+    "email": "funkyflowerspavia@gmail.com",
+    "address": "Piazzale Ferruccio Ghinaglia 6, 27100 Pavia",
+    "whatsapp": "https://wa.me/393517138976",
+    "instagram": "https://www.instagram.com/funkyflowers_pavia/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Funky+Flowers+Piazzale+Ghinaglia+6+Pavia"
+  },
+  "nav": [
+    {
+      "label": "Fiori",
+      "href": "#fiori"
+    },
+    {
+      "label": "Cose belle",
+      "href": "#collezioni"
+    },
+    {
+      "label": "Allestimenti",
+      "href": "#allestimenti"
+    },
+    {
+      "label": "La bottega",
+      "href": "#bottega"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "title": "Fiori, allestimenti.\nCose belle, a Pavia.",
+    "action": "Entra nel mondo Funky",
+    "href": "#fiori",
+    "photo": "5894087"
+  },
+  "intro": {
+    "title": "Giorgia, Carolina e un’idea di fiori.",
+    "paragraphs": [
+      "Funky Flowers nasce dall’amicizia di Giorgia Mannarino e Carolina Vaghi e dalla loro passione per i fiori e il design. La bottega è a Pavia, in Piazzale Ferruccio Ghinaglia: un punto di incontro tra fiori, allestimenti e cose belle.",
+      "Fiori freschi, secchi e stabilizzati, bouquet e composizioni per le occasioni da ricordare. Il lavoro della bottega comprende anche allestimenti per matrimoni ed eventi, con proposte da conoscere e concordare direttamente.",
+      "Nel profilo della bottega trovi composizioni, ghirlande e collaborazioni artigianali. Per un bouquet, un’idea regalo o un progetto floreale, scrivi a Giorgia e Carolina: è il modo più semplice per parlare di ciò che hai in mente."
+    ],
+    "action": "Parliamo di fiori",
+    "href": "https://wa.me/393517138976"
+  },
+  "occasions": {
+    "title": "Un mondo di cose belle.",
+    "cards": [
+      {
+        "title": "Bouquet",
+        "photo": "4522917",
+        "href": "#collezioni"
+      },
+      {
+        "title": "Ghirlande",
+        "photo": "6232497",
+        "href": "#collezioni"
+      },
+      {
+        "title": "Fiori secchi",
+        "photo": "9130691",
+        "href": "#collezioni"
+      },
+      {
+        "title": "Allestimenti",
+        "photo": "34808312",
+        "href": "#allestimenti"
+      }
+    ]
+  },
+  "catalog": {
+    "title": "Dal mondo Funky.",
+    "note": "Idee raccontate nei post della bottega. Le foto sono illustrative: apri le fonti per vedere le composizioni originali e scrivici per disponibilità e dettagli.",
+    "cards": [
+      {
+        "title": "L’AUTUNNO CHE FLEXA",
+        "text": "Il bouquet presentato il 25 settembre 2026.",
+        "photo": "4522917",
+        "alternate": "32069252",
+        "href": "https://www.instagram.com/funkyflowers_pavia/p/DdtRFAtCgQ_/"
+      },
+      {
+        "title": "ROSA PER LA POSA",
+        "text": "Il bouquet raccontato il 17 aprile 2026.",
+        "photo": "34808312",
+        "alternate": "4522917",
+        "href": "https://www.instagram.com/funkyflowers_pavia/p/DXPOeoYitR5/"
+      },
+      {
+        "title": "Ghirlande Funky",
+        "text": "Le composizioni uniche mostrate nei post di novembre.",
+        "photo": "6232497",
+        "alternate": "9130691",
+        "href": "https://www.instagram.com/funkyflowers_pavia/p/DgVHuLiCGhe/"
+      },
+      {
+        "title": "Ceramiche e fiori",
+        "text": "La collaborazione con le ceramiche artigianali Alma Gemelli.",
+        "photo": "9130691",
+        "alternate": "32069252",
+        "href": "https://www.instagram.com/almagemelli/p/Dg2MN4IjXaJ/"
+      }
+    ],
+    "sourceAction": "Guarda il post originale",
+    "enquiryAction": "Chiedi alla bottega"
+  },
+  "craft": {
+    "title": "Fiori, mani e idee.\nIl lato Funky delle cose.",
+    "action": "Guarda un video della bottega",
+    "href": "#video",
+    "photo": "32069252"
+  },
+  "splits": [
+    {
+      "id": "allestimenti",
+      "title": "Fiori per i tuoi momenti da ricordare.",
+      "text": "Un matrimonio, un evento, un’occasione speciale. Funky Flowers si occupa di fiori e allestimenti: racconta alla bottega il tuo progetto per conoscere le possibilità e i dettagli.",
+      "action": "Parla del tuo progetto",
+      "href": "https://wa.me/393517138976",
+      "photo": "34808312"
+    },
+    {
+      "id": "artigianato",
+      "title": "Quando i fiori incontrano l’artigianato.",
+      "text": "Vasi in ceramica fatti a mano e composizioni floreali: nei contenuti della bottega, la collaborazione con Alma Gemelli unisce due modi di creare. Un’idea regalo da conoscere direttamente da Giorgia e Carolina.",
+      "action": "Scopri la collaborazione",
+      "href": "https://www.instagram.com/almagemelli/p/Dg2MN4IjXaJ/",
+      "photo": "9130691"
+    }
+  ],
+  "shop": {
+    "title": "La bottega è a Pavia.\nCi trovi in Piazzale Ghinaglia.",
+    "action": "Apri la mappa",
+    "href": "https://www.google.com/maps/search/?api=1&query=Funky+Flowers+Piazzale+Ghinaglia+6+Pavia",
+    "photo": "35592787"
+  },
+  "values": [
+    {
+      "title": "Fiori freschi",
+      "text": "Bouquet e composizioni: chiedi alla bottega le proposte disponibili."
+    },
+    {
+      "title": "Secchi e stabilizzati",
+      "text": "Altri modi di raccontare i fiori, da scoprire con Giorgia e Carolina."
+    },
+    {
+      "title": "Allestimenti",
+      "text": "Per matrimoni ed eventi, parla direttamente del tuo progetto."
+    }
+  ],
+  "video": {
+    "title": "Un po’ di bottega, dal vivo.",
+    "text": "Un contenuto originale dal profilo Funky Flowers: dettagli floreali e atmosfera di bottega. Il video è riprodotto dal player ufficiale di Instagram.",
+    "url": "https://www.instagram.com/funkyflowers_pavia/reel/DgaXzqoIWTz/",
+    "embed": "https://www.instagram.com/p/DgaXzqoIWTz/embed/",
+    "frameTitle": "Video originale di Funky Flowers",
+    "source": "Guarda su Instagram",
+    "load": "Apri il video della bottega",
+    "close": "Chiudi il video",
+    "notice": "Il player si collega a Instagram quando è visibile. Le musiche e i contenuti restano sulla piattaforma originale."
+  },
+  "contact": {
+    "title": "Hai un’idea?\nFacciamola fiorire.",
+    "text": "Per bouquet, allestimenti, disponibilità e informazioni, scrivi direttamente alla bottega.",
+    "action": "Scrivi su WhatsApp",
+    "href": "https://wa.me/393517138976"
+  },
+  "ui": {
+    "menu": "Apri il menu",
+    "close": "Chiudi il menu",
+    "skip": "Vai al contenuto",
+    "previous": "Precedente",
+    "next": "Successivo",
+    "illustrative": "Foto illustrativa",
+    "preview": "Proposta indipendente di sito. Le fotografie illustrative non raffigurano prodotti, persone, locali o allestimenti di Funky Flowers. Le composizioni originali sono visibili nei post e nel video collegati.",
+    "credits": "Fotografie illustrative: Pexels. Video e post: profili Instagram originali.",
+    "contact": "Contatti",
+    "flowers": "Fiori e progetti",
+    "shop": "La bottega",
+    "follow": "Seguici",
+    "back": "Torna all’inizio",
+    "email": "Scrivi un’e-mail",
+    "whatsapp": "WhatsApp",
+    "directions": "Indicazioni stradali",
+    "footerText": "Fiori, allestimenti, cose belle.\nGiorgia e Carolina, a Pavia."
+  }
+}

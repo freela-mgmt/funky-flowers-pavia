@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "id": "flower-dose",
+  "name": "Flower Dose homepage",
+  "status": "ready",
+  "created_on": "2026-12-14",
+  "references": [
+    {
+      "type": "website",
+      "url": "https://flowerdose.com.au/",
+      "canonical_url": "https://flowerdose.com.au/",
+      "curation_url": "https://www.awwwards.com/sites/flower-dose",
+      "evidence_path": "catalog/art-directions/references/flower-dose/engineering/evidence/desktop-settled-hero.png",
+      "sha256": "a78a36de03dfe6e7d08a11642b426c6ca4c04447cdf1fed4f9a3f5ab88633838",
+      "method": "Public live two-viewport DOM, full/section captures, CSS/JS and actual Web Animations",
+      "limitations": [
+        "Some source lazy images remain pink placeholders and full-page screenshots contain offscreen entrance states; inspect section captures and measured DOM separately.",
+        "Marketing signup popup observed; popup form is not a requirement for a T0 florist proposal.",
+        "One mobile catalog section capture briefly includes dismissed signup overlay; recapture scheduled.",
+        "Original source logo/photos/code are analysis-only, not licensed production media."
+      ]
+    }
+  ],
+  "engineering": "catalog/art-directions/references/flower-dose/engineering/blueprint.json",
+  "observed_visuals": "Centered two-row commerce header, full-bleed floral hero with lower-left copy, centered editorial band, horizontal occasion tiles,4columncatalog, alternating photographic banners and reversible50/50 narrative,3valuesband and5columnfooter.",
+  "art_direction_prompt": "Preserve measured source hierarchy, crop, spacing, responsive carousel/stack and evidenced motion. Use different licensed media and verified facts. Mandatory actual UI/UX palette/fonts replace original colors/typography.",
+  "global_rules": [
+    "Desktop header127px/mobile56px",
+    "Fullwidth inset56px desktop/24px mobile",
+    "Hero700px desktop and mobile1.528 aspect ratio",
+    "Section padding96px desktop/64px mobile",
+    "Occasion400px cards/24px gap; mobile74%/16px gap",
+    "Catalog4columnsdesktop/mobile74%carousel32pxgap",
+    "50/50 portrait split with874px desktop photo at1440wide",
+    "Entrances800ms ease400ms delay50px translateY",
+    "Fullwidth mobile left drawer200ms under header",
+    "Slider300ms ease-in-out; no autoplay"
+  ],
+  "section_rules": {
+    "hero": {
+      "root_node_ids": {
+        "desktop": "desktop-node-302",
+        "mobile": "mobile-node-302"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 700
+        },
+        "mobile": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 595.828125
+        }
+      }
+    },
+    "introduction": {
+      "root_node_ids": {
+        "desktop": "desktop-node-316",
+        "mobile": "mobile-node-316"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 700,
+          "width": 1440,
+          "height": 664.28125
+        },
+        "mobile": {
+          "x": 0,
+          "y": 595.828125,
+          "width": 390,
+          "height": 766.484375
+        }
+      }
+    },
+    "occasion-carousel": {
+      "root_node_ids": {
+        "desktop": "desktop-node-328",
+        "mobile": "mobile-node-328"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 1364.28125,
+          "width": 1440,
+          "height": 859.296875
+        },
+        "mobile": {
+          "x": 0,
+          "y": 1362.3125,
+          "width": 390,
+          "height": 582.0625
+        }
+      }
+    },
+    "catalog": {
+      "root_node_ids": {
+        "desktop": "desktop-node-401",
+        "mobile": "mobile-node-401"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 2223.578125,
+          "width": 1440,
+          "height": 1805.4375
+        },
+        "mobile": {
+          "x": 0,
+          "y": 1944.375,
+          "width": 390,
+          "height": 570.015625
+        }
+      }
+    },
+    "craft-band": {
+      "root_node_ids": {
+        "desktop": "desktop-node-811",
+        "mobile": "mobile-node-811"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 4029.015625,
+          "width": 1440,
+          "height": 700
+        },
+        "mobile": {
+          "x": 0,
+          "y": 2514.390625,
+          "width": 390,
+          "height": 595.828125
+        }
+      }
+    },
+    "wedding-split": {
+      "root_node_ids": {
+        "desktop": "desktop-node-825",
+        "mobile": "mobile-node-825"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 4729.015625,
+          "width": 1440,
+          "height": 1066
+        },
+        "mobile": {
+          "x": 0,
+          "y": 3110.21875,
+          "width": 390,
+          "height": 561.40625
+        }
+      }
+    },
+    "gifts-split": {
+      "root_node_ids": {
+        "desktop": "desktop-node-847",
+        "mobile": "mobile-node-847"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 5795.015625,
+          "width": 1440,
+          "height": 1066
+        },
+        "mobile": {
+          "x": 0,
+          "y": 3671.625,
+          "width": 390,
+          "height": 561.40625
+        }
+      }
+    },
+    "shop-band": {
+      "root_node_ids": {
+        "desktop": "desktop-node-867",
+        "mobile": "mobile-node-867"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 6861.015625,
+          "width": 1440,
+          "height": 700
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4233.03125,
+          "width": 390,
+          "height": 595.828125
+        }
+      }
+    },
+    "service-values": {
+      "root_node_ids": {
+        "desktop": "desktop-node-882",
+        "mobile": "mobile-node-882"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 7561.015625,
+          "width": 1440,
+          "height": 333.59375
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4828.859375,
+          "width": 390,
+          "height": 874.390625
+        }
+      }
+    },
+    "contact-band": {
+      "root_node_ids": {
+        "desktop": "desktop-node-905",
+        "mobile": "mobile-node-905"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 7894.609375,
+          "width": 1440,
+          "height": 428.59375
+        },
+        "mobile": {
+          "x": 0,
+          "y": 5703.25,
+          "width": 390,
+          "height": 349.1875
+        }
+      }
+    },
+    "footer": {
+      "root_node_ids": {
+        "desktop": "desktop-node-927",
+        "mobile": "mobile-node-927"
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 8323.203125,
+          "width": 1440,
+          "height": 596.78125
+        },
+        "mobile": {
+          "x": 0,
+          "y": 6052.4375,
+          "width": 390,
+          "height": 820.78125
+        }
+      }
+    }
+  },
+  "motion_spec": {
+    "entrance": {
+      "observed": true,
+      "source": "CSS fade-in + public global.js viewport/load scroll listener",
+      "trigger": "Bottom of viewport reaches cumulative offsetTop; once-only added class",
+      "duration_ms": 800,
+      "delay_ms": 400,
+      "easing": "ease in keyframe segments; effect timing linear",
+      "opacity": [
+        0,
+        1
+      ],
+      "translateY_px": [
+        50,
+        0
+      ],
+      "evidence": "desktop-dom.json animations and global.js; section state screenshots"
+    },
+    "menu": {
+      "observed": true,
+      "placement": "Full viewport width left drawer below56px mobile header",
+      "duration_ms": 200,
+      "easing": "CSS ease (computed Web Animations frames have linear segment timing)",
+      "translation": [
+        "-100%",
+        "0"
+      ],
+      "icon_swap_ms": 150,
+      "body_scroll_lock": true,
+      "evidence": "mobile-menu-state.json, component-menu-drawer.css, global.js"
+    },
+    "sliders": {
+      "library": "Splide3.6.12, loaded and configured by custom elements",
+      "duration_ms": 300,
+      "easing": "ease-in-out",
+      "autoplay": false,
+      "occasion": {
+        "desktop_card_width_px": 400,
+        "desktop_gap_px": 24,
+        "mobile_card_width": "74%",
+        "mobile_gap_px": 16
+      },
+      "catalog": {
+        "desktop": "destroyed slider; four-column grid",
+        "mobile_card_width": "74%",
+        "mobile_gap_px": 32
+      },
+      "breakpoint_px": 990,
+      "evidence": [
+        "component-tiles-slider.js",
+        "component-products-carousel.js",
+        "splide.min.js"
+      ]
+    },
+    "product_hover": {
+      "image_crossfade_ms": 600,
+      "easing": "ease-in-out",
+      "quick_action_opacity_ms": 800,
+      "evidence": "component-product-card.css"
+    },
+    "header": {
+      "initial": "Static127px desktop/56px mobile",
+      "scrolled": "Fixed top0 after scrollY>0, return static at0; no hide-on-down observed",
+      "layout_effect": "Source removes header from flow, shifting main coordinates by header height; initial and scrolled states recorded separately",
+      "evidence": "desktop-section-states.json header, mobile-section-states.json header, sticky-header.js"
+    }
+  },
+  "referenceCatalogId": "ref-ffd45cd73984",
+  "artReferenceSource": "catalog",
+  "selectionReason": "Zero-use direct florist reference, composition adapted to verified examples and enquiries; no unsupported ecommerce claims."
+}

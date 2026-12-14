@@ -1,0 +1,3 @@
+import {AbstractFactory,JsonConfigManager} from '@funky/core';import type {SliderPort} from '../../../domain/ports/slider/slider.port';import {SplideSliderAdapter} from '../../adapters/slider/splide/splide-slider.adapter';import settings from '../../../../config/default.json';
+class SliderFactory extends AbstractFactory<SliderPort,SliderPort>{protected makeInfra(){const provider=this.config.get().infra.slider?.provider;const registry:Record<string,()=>SliderPort>={splide:()=>new SplideSliderAdapter()};if(!provider||!registry[provider])throw new Error('Unknown slider provider');return registry[provider]()}protected makeService(port:SliderPort){return port}}
+export function makeSliderPort(){return new SliderFactory(new JsonConfigManager(settings)).make()}

@@ -1,0 +1,54 @@
+{
+  "source_css_url": "https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@300;400;500;600;700&family=Great+Vibes&display=swap",
+  "font_faces": [
+    {
+      "family": "Cormorant Infant",
+      "style": "normal",
+      "weight": "300",
+      "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrhxYOWT.ttf",
+      "file": "cormorant-infant-300-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Cormorant Infant",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgvYOWT.ttf",
+      "file": "cormorant-infant-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Cormorant Infant",
+      "style": "normal",
+      "weight": "500",
+      "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrgdYOWT.ttf",
+      "file": "cormorant-infant-500-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Cormorant Infant",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrjxZ-WT.ttf",
+      "file": "cormorant-infant-600-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Cormorant Infant",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/cormorantinfant/v22/HhyCU44g9vKiM1sORYSiWeAsLN99xfs9KOOc_agJPrjIZ-WT.ttf",
+      "file": "cormorant-infant-700-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Great Vibes",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/greatvibes/v21/RWmMoKWR9v4ksMfaWd_JN-XC.ttf",
+      "file": "great-vibes-400-normal.ttf",
+      "unicode_range": null
+    }
+  ],
+  "license": "SIL Open Font License; exact license files saved per family"
+}
